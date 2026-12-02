@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="is-a.dev Registry banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#5C46EB" stop-opacity=".45"/></linearGradient>
+    <linearGradient id="ac" x1="0" x2="1"><stop stop-color="#5C46EB"/><stop offset="1" stop-color="#00B8D9"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#5C46EB" stop-opacity=".4"/><stop offset="1" stop-color="#5C46EB" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle cx="990" cy="150" r="230" fill="url(#glow)"/>
+  
+  <g stroke="#5C46EB" stroke-width="1.5" opacity=".55">
+  <path d="M820 90H1140M820 130H1140M820 170H1140M820 210H1140"/>
+  <path d="M820 70V230M880 70V230M940 70V230M1000 70V230M1060 70V230M1120 70V230"/></g>
+  <rect x="880" y="110" width="120" height="80" rx="8" fill="#5C46EB" opacity=".25" stroke="#5C46EB" stroke-width="2"/>
+  <rect x="1010" y="130" width="100" height="80" rx="8" fill="#00B8D9" opacity=".2" stroke="#00B8D9" stroke-width="2"/>
+  <rect x="0" y="296" width="1200" height="4" fill="url(#ac)"/>
+  <text x="64" y="86" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" letter-spacing="5" font-weight="600" fill="#00B8D9">FANOM / DOMAINS / COMMUNITY</text>
+  <text x="62" y="170" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="62" font-weight="800" fill="#ffffff">is-a.dev Registry</text>
+  <text x="65" y="218" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="21" fill="#aab4c8">A fork of the free .is-a.dev subdomain registry — claim a name with one pull request.</text>
+</svg>

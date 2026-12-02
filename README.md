@@ -15,6 +15,18 @@
 <p align="center">📕 <a href="https://docs.is-a.dev">Documentation</a> &bull; 📜 <a href="https://is-a.dev/terms">Terms of Service</a> &bull; 💖 <a href="https://donate.is-a.dev">Donate</a></p>
 
 ---
+<p align="center">
+  <img src="docs/logo.svg" alt="is-a.dev Registry logo" width="72">
+</p>
+
+<h2 align="center" id="use-cases">Use cases</h2>
+
+- **Claim a subdomain** — Fork the registry, add one JSON record and open a pull request for yourname.is-a.dev.
+- **Point it anywhere** — Records can target GitHub Pages, Vercel, Netlify, Cloudflare or any host you control.
+- **Read the registry** — The directory of JSON files is the source of truth; every claim is visible in the git history.
+- **Report abuse** — Subdomains that break the terms can be reported with evidence through a GitHub issue.
+
+---
 
 ## 📢 Announcements
 Please join our [Discord server](https://discord.gg/is-a-dev-830872854677422150) for announcements, service updates, and downtime notifications regarding the service.
